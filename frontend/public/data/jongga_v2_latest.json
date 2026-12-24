@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "total_candidates": 30,
   "filtered_count": 0,
   "signals": [],
   "by_grade": {},
   "by_market": {},
-  "processing_time_ms": 30984.13634300232,
-  "updated_at": "2026-12-23T14:14:55"
+  "processing_time_ms": 19974.758863449097,
+  "updated_at": "2026-12-24T14:17:40"
 }
